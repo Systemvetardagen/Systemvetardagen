@@ -3,6 +3,100 @@
   "subtitle": "Stay updated with the latest news, announcements, and insights from Systemvetardagen 2026",
   "readMore": "Read more",
   "posts": {
+    "traineeprogram": {
+      "title": "Trainee programs – a first step into working life",
+      "date": "December 4, 2026",
+      "paragraphs": [
+        [
+          {
+            "type": "text",
+            "content": "Figuring out what you want to do after graduation can feel a little overwhelming. With so many companies, roles, and career paths to choose from, how do you know which one will suit you best? One option worth a closer look is a trainee program."
+          }
+        ],
+        [
+          {
+            "type": "heading",
+            "content": "What exactly is a trainee program?"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "A trainee program is a structured development program usually designed for recent graduates. Programs often last one to two years and combine hands-on work with training, workshops, and mentoring."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "As a trainee, you earn a salary while gaining work experience, developing your skills, and building your professional network. Many programs also give you the chance to rotate through different departments and roles."
+          }
+        ],
+        [
+          {
+            "type": "heading",
+            "content": "What kinds of trainee programs are available?"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "For those of us studying IT or information systems, there are plenty of opportunities in fields such as AI, cybersecurity, enterprise systems, IT consulting, data analytics, and software development."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "On "
+          },
+          {
+            "type": "link",
+            "content": "TraineeGuiden.se",
+            "href": "https://www.traineeguiden.se/",
+            "external": true
+          },
+          {
+            "type": "text",
+            "content": ", you can find current trainee programs, application dates, and information about employers. The site also lists certified trainee programs that meet specific standards for pay, terms of employment, and professional development."
+          }
+        ],
+        [
+          {
+            "type": "heading",
+            "content": "Our top tips for applying"
+          }
+        ],
+        [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              {
+                "title": "Start early.",
+                "content": "Many programs open for applications several months before they start."
+              },
+              {
+                "title": "Apply widely.",
+                "content": "Explore different companies, industries, and roles."
+              },
+              {
+                "title": "Compare programs.",
+                "content": "How they’re structured, the terms of employment, and the opportunities to develop your skills can all vary."
+              },
+              {
+                "title": "Talk to former trainees.",
+                "content": "Their experiences can give you a better sense of the program than the job ad alone."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Even if you have a few semesters left before graduation, it’s worth exploring which trainee programs interest you. When you meet employers at Systemvetardagen, ask about their trainee programs, how the recruitment process works, and what they look for in future trainees!"
+          }
+        ]
+      ]
+    },
     "coordinators": {
       "title": "Meet the Coordinators of 2027",
       "date": "November 20, 2026",
