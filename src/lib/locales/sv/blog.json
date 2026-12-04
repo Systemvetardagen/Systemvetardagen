@@ -3,6 +3,100 @@
   "subtitle": "Håll dig uppdaterad med de senaste nyheterna, tillkännagivandena och insikterna från Systemvetardagen 2026",
   "readMore": "Läs mer",
   "posts": {
+    "traineeprogram": {
+      "title": "Traineeprogram - ett första steg in i arbetslivet",
+      "date": "4 December, 2026",
+      "paragraphs": [
+        [
+          {
+            "type": "text",
+            "content": "Att börja fundera på vad man vill göra efter examen kan vara lite överväldigande. Det finns mängder av företag, roller och karriärvägar att välja mellan, men hur vet man egentligen vad som passar en bäst? Ett alternativ som är värt att kika närmare på är traineeprogram."
+          }
+        ],
+        [
+          {
+            "type": "heading",
+            "content": "Vad är egentligen ett traineeprogram?"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Ett traineeprogram är ett strukturerat utvecklingsprogram som vanligtvis riktar sig till nyexaminerade studenter. Programmen pågår ofta mellan ett och två år och kombinerar praktiskt arbete med utbildningar, workshops och mentorskap."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Som trainee får du lön samtidigt som du skaffar dig arbetslivserfarenhet, utvecklar din kompetens och bygger ditt professionellt nätverk. Många program erbjuder även rotation mellan olika avdelningar och roller."
+          }
+        ],
+        [
+          {
+            "type": "heading",
+            "content": "Vilka traineeprogram finns det?"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "För oss IT- och systemvetarstudenter finns det gott om möjligheter inom bland annat AI, cybersäkerhet, affärssystem, IT-konsulting, dataanalys och systemutveckling."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "På "
+          },
+          {
+            "type": "link",
+            "content": "TraineeGuiden.se",
+            "href": "https://www.traineeguiden.se/",
+            "external": true
+          },
+          {
+            "type": "text",
+            "content": " hittar du aktuella traineeprogram, ansökningsdatum och information om olika arbetsgivare. Där hittar du även certifierade traineeprogram som uppfyller särskilda kvalitetskrav gällande lön, anställningsvillkor och kompetensutveckling."
+          }
+        ],
+        [
+          {
+            "type": "heading",
+            "content": "Våra bästa tips inför ansökan"
+          }
+        ],
+        [
+          {
+            "type": "list",
+            "ordered": false,
+            "items": [
+              {
+                "title": "Börja i god tid.",
+                "content": "Många ansökningar öppnar flera månader innan programstart."
+              },
+              {
+                "title": "Sök brett.",
+                "content": "Undersök olika företag, branscher och roller."
+              },
+              {
+                "title": "Jämför programmen.",
+                "content": "Upplägg, anställningsvillkor och utvecklingsmöjligheter kan skilja sig åt."
+              },
+              {
+                "title": "Prata med tidigare trainees.",
+                "content": "Deras erfarenheter kan ge en bättre bild av programmet än själva jobbannonsen."
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Även om du har några terminer kvar till examen kan det vara värt att redan nu undersöka vilka traineeprogram som intresserar dig. Passa gärna på att fråga företagen på Systemvetardagen om deras traineeprogram, hur rekryteringsprocessen ser ut och vad de söker hos sina framtida trainees!"
+          }
+        ]
+      ]
+    },
     "coordinators": {
       "title": "Möt koordinatorerna för 2027",
       "date": "20 November, 2026",
