@@ -15,7 +15,7 @@
   "viewMap": "View Floor Map",
   "signup": "Sign up for updates",
   "exhibitors": "Browse All Exhibitors",
-  "companies": "See all {{count}} previous fair exhibitors",
+  "companies": "See all {{count}} exhibitors",
   "body": {
     "infoSections": {
       "anniversary": {
@@ -95,7 +95,5 @@
       },
       "viewAllBlogPosts": "View all blog posts"
     }
-  },
-  "previousExhibitors": "Previous fair exhibitors · 2027 participants will be announced later",
-  "previousPartners": "Previous fair partners"
+  }
 }
