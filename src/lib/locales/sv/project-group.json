@@ -36,13 +36,15 @@
           "name": "Muhammad Ans",
           "image": "ans-muhammad.webp",
           "role": "Head of Web Development",
-          "email": "muhammad.ans@disk.su.se"
+          "email": "muhammad.ans@disk.su.se",
+          "github": "https://github.com/Ans1337"
         },
         {
           "name": "Alexander Rosenkrans",
           "image": "alexander-rosenkrans.webp",
           "role": "Vice Head of Web Development",
-          "email": "alexander.rosenkrans@disk.su.se"
+          "email": "alexander.rosenkrans@disk.su.se",
+          "github": "https://github.com/rosenkr"
         }
       ]
     },
