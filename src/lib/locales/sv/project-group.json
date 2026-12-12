@@ -6,22 +6,26 @@
         {
           "name": "Emma Lenstrup",
           "image": "emma-lenstrup.webp",
-          "role": "Project Manager"
+          "role": "Project Manager",
+          "email": "emma.lenstrup@disk.su.se"
         },
         {
           "name": "Emilia Tuvner",
           "image": "emilia-tuvner.webp",
-          "role": "Project Coordinator"
+          "role": "Project Coordinator",
+          "email": "emilia.tuvner@disk.su.se"
         },
         {
           "name": "Matilda Borg",
           "image": "matilda-borg.webp",
-          "role": "Project Coordinator"
+          "role": "Project Coordinator",
+          "email": "matilda.borg@disk.su.se"
         },
         {
           "name": "Zihan Gao",
           "image": "zihan-gao.webp",
-          "role": "Project Coordinator"
+          "role": "Project Coordinator",
+          "email": "zihan.gao@disk.su.se"
         }
       ]
     },
@@ -31,12 +35,14 @@
         {
           "name": "Ans Muhammad",
           "image": "ans-muhammad.webp",
-          "role": "Head of Web Development"
+          "role": "Head of Web Development",
+          "email": "muhammad.ans@disk.su.se"
         },
         {
           "name": "Alexander Rosenkrans",
           "image": "alexander-rosenkrans.webp",
-          "role": "Vice Head of Web Development"
+          "role": "Vice Head of Web Development",
+          "email": "alexander.rosenkrans@disk.su.se"
         }
       ]
     },
@@ -46,12 +52,14 @@
         {
           "name": "David Leander",
           "image": "david-leander.webp",
-          "role": "Head of Business Relations & Sales"
+          "role": "Head of Business Relations & Sales",
+          "email": "david.leander@disk.su.se"
         },
         {
           "name": "Linnea Ekola",
           "image": "linnea-ekola.webp",
-          "role": "Vice Head of Business Relations & Sales"
+          "role": "Vice Head of Business Relations & Sales",
+          "email": "linnea.ekola@disk.su.se"
         }
       ]
     },
@@ -61,7 +69,8 @@
         {
           "name": "Anton Antmar",
           "image": "anton-antmar.webp",
-          "role": "Head of Logistics"
+          "role": "Head of Logistics",
+          "email": "anton.antmar@disk.su.se"
         }
       ]
     },
@@ -71,12 +80,14 @@
         {
           "name": "Elsa Reppling",
           "image": "elsa-reppling.webp",
-          "role": "Head of Events"
+          "role": "Head of Events",
+          "email": "elsa.reppling@disk.su.se"
         },
         {
           "name": "Selma Söderström",
           "image": "selma-soderstrom.webp",
-          "role": "Vice Head of Events"
+          "role": "Vice Head of Events",
+          "email": "selma.soderstrom@disk.su.se"
         }
       ]
     },
@@ -86,12 +97,14 @@
         {
           "name": "Maj Nedfors",
           "image": "maj-nedfors.webp",
-          "role": "Head of Marketing"
+          "role": "Head of Marketing",
+          "email": "maj.nedfors@disk.su.se"
         },
         {
           "name": "Andra Oachesu",
           "image": "andra-oachesu.webp",
-          "role": "Vice Head of Marketing"
+          "role": "Vice Head of Marketing",
+          "email": "andra.oachesu@disk.su.se"
         }
       ]
     }
