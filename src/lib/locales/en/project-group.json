@@ -4,25 +4,24 @@
       "name": "Project Management",
       "leaders": [
         {
-          "name": "Diana Noran",
-          "image": "diana.webp",
-          "role": "Project Manager",
-          "linkedIn": "https://www.linkedin.com/in/diana-noran/",
-          "email": "diana.noran@disk.su.se"
+          "name": "Emma Lenstrup",
+          "image": "emma-lenstrup.webp",
+          "role": "Project Manager"
         },
         {
-          "name": "Tanja Hosseinzadeh",
-          "image": "tanja.webp",
-          "role": "Project Coordinator",
-          "linkedIn": "https://www.linkedin.com/in/tanja-hosseinzadeh/",
-          "email": "tanja.hosseinzadeh@disk.su.se"
+          "name": "Emilia Tuvner",
+          "image": "emilia-tuvner.webp",
+          "role": "Project Coordinator"
         },
         {
-          "name": "David Singhateh",
-          "image": "david.webp",
-          "role": "Project Coordinator",
-          "linkedIn": "https://www.linkedin.com/in/david-singhateh-680489303/",
-          "email": "david.singhateh@disk.su.se"
+          "name": "Matilda Borg",
+          "image": "matilda-borg.webp",
+          "role": "Project Coordinator"
+        },
+        {
+          "name": "Zihan Gao",
+          "image": "zihan-gao.webp",
+          "role": "Project Coordinator"
         }
       ]
     },
@@ -30,20 +29,14 @@
       "name": "Web development",
       "leaders": [
         {
-          "name": "Willhelm Durelius",
-          "image": "wille.webp",
-          "role": "Head of Web Development",
-          "linkedIn": "https://linkedin.com/in/wilhelm-durelius-6a11012b1",
-          "github": "https://github.com/durelius",
-          "email": "wilhelm.durelius@disk.su.se"
+          "name": "Ans Muhammad",
+          "image": "ans-muhammad.webp",
+          "role": "Head of Web Development"
         },
         {
-          "name": "Fredrik Etsare",
-          "image": "frippe.webp",
-          "role": "Vice Head of Web Development",
-          "linkedIn": "https://linkedIn.com/in/fredrik-etsare-20a535255/",
-          "github": "https://github.com/fetsare",
-          "email": "fredrik.etsare@disk.su.se"
+          "name": "Alexander Rosenkrans",
+          "image": "alexander-rosenkrans.webp",
+          "role": "Vice Head of Web Development"
         }
       ]
     },
@@ -51,18 +44,14 @@
       "name": "Business Relations & Sales",
       "leaders": [
         {
-          "name": "Sophie Sandberg",
-          "image": "sophie.webp",
-          "role": "Head of Business Relations & Sales",
-          "linkedIn": "https://www.linkedin.com/in/sophie-sandberg/",
-          "email": "sophie.sandberg@disk.su.se"
+          "name": "David Leander",
+          "image": "david-leander.webp",
+          "role": "Head of Business Relations & Sales"
         },
         {
-          "name": "Natnael Debesay",
-          "image": "natnael.webp",
-          "role": "Vice Head of Business Relations & Sales",
-          "linkedIn": "https://www.linkedin.com/in/natnael-debesay/",
-          "email": "natnael.debesay@disk.su.se"
+          "name": "Linnea Ekola",
+          "image": "linnea-ekola.webp",
+          "role": "Vice Head of Business Relations & Sales"
         }
       ]
     },
@@ -70,36 +59,39 @@
       "name": "Logistics",
       "leaders": [
         {
-          "name": "Omid Khan",
-          "image": "omid.webp",
-          "role": "Head of Logistics",
-          "linkedIn": "https://www.linkedin.com/in/omid-khan-0386a3295/",
-          "email": "omid.khan@disk.su.se"
-        },
-        {
-          "name": "Ellika Lind",
-          "image": "elika.webp",
-          "role": "Vice Head of Logistics",
-          "linkedIn": "https://www.linkedin.com/in/ellika-lind-996411241/",
-          "email": "ellika.lind@disk.su.se"
+          "name": "Anton Antmar",
+          "image": "anton-antmar.webp",
+          "role": "Head of Logistics"
         }
       ]
     },
     {
-      "name": "Events & Marketing",
+      "name": "Events",
       "leaders": [
         {
-          "name": "Ellen Hillborg",
-          "image": "ellen.webp",
-          "role": "Head of Marketing & Events",
-          "linkedIn": "https://www.linkedin.com/in/ellen-hillborg-562508237/",
-          "email": "ellen.hillborg@disk.su.se"
+          "name": "Elsa Reppling",
+          "image": "elsa-reppling.webp",
+          "role": "Head of Events"
         },
         {
-          "name": "Maria Ontiveros Balderas",
-          "image": "maria.webp",
-          "role": "Vice Head of Events",
-          "email": "maria.ontiveros.balderas@disk.su.se"
+          "name": "Selma Söderström",
+          "image": "selma-soderstrom.webp",
+          "role": "Vice Head of Events"
+        }
+      ]
+    },
+    {
+      "name": "Marketing",
+      "leaders": [
+        {
+          "name": "Maj Nedfors",
+          "image": "maj-nedfors.webp",
+          "role": "Head of Marketing"
+        },
+        {
+          "name": "Andra Oachesu",
+          "image": "andra-oachesu.webp",
+          "role": "Vice Head of Marketing"
         }
       ]
     }
