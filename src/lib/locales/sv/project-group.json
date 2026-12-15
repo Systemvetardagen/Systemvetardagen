@@ -7,25 +7,29 @@
           "name": "Emma Lenstrup",
           "image": "emma-lenstrup.webp",
           "role": "Project Manager",
-          "email": "emma.lenstrup@disk.su.se"
+          "email": "emma.lenstrup@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/emma-lenstrup/"
         },
         {
           "name": "Emilia Tuvner",
           "image": "emilia-tuvner.webp",
           "role": "Project Coordinator",
-          "email": "emilia.tuvner@disk.su.se"
+          "email": "emilia.tuvner@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/emilia-tuvner-a77438198/"
         },
         {
           "name": "Matilda Borg",
           "image": "matilda-borg.webp",
           "role": "Project Coordinator",
-          "email": "matilda.borg@disk.su.se"
+          "email": "matilda.borg@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/matilda-rosling-borg-85273028a/"
         },
         {
           "name": "Zihan Gao",
           "image": "zihan-gao.webp",
           "role": "Project Coordinator",
-          "email": "zihan.gao@disk.su.se"
+          "email": "zihan.gao@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/zihan-gao-66a631337/"
         }
       ]
     },
@@ -45,7 +49,8 @@
           "image": "alexander-rosenkrans.webp",
           "role": "Vice Head of Web Development",
           "email": "alexander.rosenkrans@disk.su.se",
-          "github": "https://github.com/rosenkr"
+          "github": "https://github.com/rosenkr",
+          "linkedIn": "https://www.linkedin.com/in/alexander-rosenkrans/"
         }
       ]
     },
@@ -59,10 +64,11 @@
           "email": "david.leander@disk.su.se"
         },
         {
-          "name": "Linnea Ekola",
+          "name": "Linnéa Ekola",
           "image": "linnea-ekola.webp",
           "role": "Vice Head of Business Relations & Sales",
-          "email": "linnea.ekola@disk.su.se"
+          "email": "linnea.ekola@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/linn%C3%A9a-ekola-359a1b358/"
         }
       ]
     },
@@ -73,7 +79,8 @@
           "name": "Anton Antmar",
           "image": "anton-antmar.webp",
           "role": "Head of Logistics",
-          "email": "anton.antmar@disk.su.se"
+          "email": "anton.antmar@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/anton-antmar-37a5041b9/"
         }
       ]
     },
@@ -84,13 +91,15 @@
           "name": "Elsa Reppling",
           "image": "elsa-reppling.webp",
           "role": "Head of Events",
-          "email": "elsa.reppling@disk.su.se"
+          "email": "elsa.reppling@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/elsa-reppling-7b0745455/"
         },
         {
           "name": "Selma Söderström",
           "image": "selma-soderstrom.webp",
           "role": "Vice Head of Events",
-          "email": "selma.soderstrom@disk.su.se"
+          "email": "selma.soderstrom@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/selma-s%C3%B6derstr%C3%B6m-6057411bb/"
         }
       ]
     },
@@ -107,7 +116,8 @@
           "name": "Andra Oachesu",
           "image": "andra-oachesu.webp",
           "role": "Vice Head of Marketing",
-          "email": "andra.oachesu@disk.su.se"
+          "email": "andra.oachesu@disk.su.se",
+          "linkedIn": "https://www.linkedin.com/in/andra-o-b65781183/"
         }
       ]
     }
