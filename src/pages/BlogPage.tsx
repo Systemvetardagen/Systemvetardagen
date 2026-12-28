@@ -2,6 +2,7 @@ import { useTranslation } from "react-i18next";
 import { Link, useParams, Navigate } from "react-router-dom";
 import { FadeInSection } from "../components/layout";
 import { Partners } from "@/components";
+import { cn } from "@/lib/utils";
 
 export interface BlogListItem {
   title: string;
@@ -11,6 +12,8 @@ export interface BlogListItem {
 export interface BlogParagraph {
   type: "text" | "link" | "list" | "heading";
   content?: string;
+  bold?: boolean;
+  italic?: boolean;
   href?: string;
   external?: boolean;
   ordered?: boolean;
@@ -127,7 +130,18 @@ const BlogPage = () => {
           </a>
         );
       }
-      return <span key={index}>{segment.content}</span>;
+      return (
+        <span
+          key={index}
+          className={cn(
+            "whitespace-pre-line",
+            segment.bold && "font-bold",
+            segment.italic && "italic"
+          )}
+        >
+          {segment.content}
+        </span>
+      );
     });
   };
 
