@@ -3,6 +3,103 @@
   "subtitle": "Håll dig uppdaterad med de senaste nyheterna, tillkännagivandena och insikterna från Systemvetardagen 2026",
   "readMore": "Läs mer",
   "posts": {
+    "studentengagement": {
+      "title": "Värdet av studentengagemang utanför klassrummet",
+      "date": "28 December, 2026",
+      "paragraphs": [
+        [
+          {
+            "type": "text",
+            "content": "En universitetsutbildning lägger grunden för en yrkeskarriär, men några av de mest värdefulla erfarenheterna för karriären får du utanför klassrummet.",
+            "italic": true
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Under det tredje och sista året på min kandidatutbildning sa en vän till mig att en kandidatexamen är som toalettpapper: helt osexigt, men högst nödvändigt. Naturligtvis kan man diskutera hur sant det är, men jag kände igen mig i känslan. En kandidatexamen i data- och systemvetenskap ger dig tillträde till spelplanen och etablerar dig åtminstone som en junior spelare."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Det finns förstås sätt att stärka sin utgångsposition. En vanlig och väletablerad väg är att läsa en master för att få mer avancerade och specialiserade kunskaper. Men det finns också mycket du kan göra under hela din studietid."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Universitetet ger oss möjlighet att utveckla tekniska färdigheter som programmering, SQL och kravhantering, men andra kompetenser är svårare att skaffa sig enbart genom formell utbildning. Ledarskap, kommunikation och samarbete är färdigheter som utvecklas i samspel med andra, genom att ta ansvar och hantera verkliga situationer."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Det är stor skillnad mellan att påstå sig ha en färdighet och att kunna visa det. Vem som helst kan kalla sig lagspelare i sitt CV, men alla kan inte förklara hur de har hanterat meningsskiljaktigheter, samordnat ett team eller tagit ansvar för ett projekts resultat."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Använd studietiden till att bygga upp din portfölj av erfarenheter. Engagera dig i något vid sidan av studierna, oavsett om det innebär att gå med i Systemvetardagen, bli kursassistent eller hjälpa andra med studierna som volontär. Sådana erfarenheter ger värdefulla möjligheter att ta ansvar, utmana dig själv och tillämpa dina kunskaper i nya sammanhang medan du fortfarande studerar."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Ta tillfället i akt att utvecklas, experimentera, fatta beslut och upptäcka nya sidor hos dig själv. Genom att leda flera projekt har jag upptäckt både hur mycket jag tycker om projektledning och hur mycket det finns kvar att lära om gott ledarskap. Jag gör mycket hellre den upptäckten nu än i en yrkesroll där ansvaret och konsekvenserna kan vara betydligt större."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Mot slutet av kandidatutbildningen förväntas du fatta ett ganska stort beslut. Oavsett om du funderar på vilket masterprogram du ska söka eller vilka jobbmöjligheter du ska satsa på, måste du bestämma vart du ska härnäst. De flesta program inom data- och systemvetenskap är breda och kan leda till många olika karriärvägar. Hur ska du veta om du borde bli utvecklare, projektledare, verksamhetsanalytiker eller IT-konsult när du har begränsad inblick i hur yrkena faktiskt ser ut?"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Därför handlar studentengagemang inte bara om att utveckla färdigheter, utan också om att upptäcka vilka färdigheter du vill utveckla. Genom att utforska olika roller, ansvarsområden och arbetsmiljöer innan du bestämmer dig för en viss karriärväg kan du upptäcka ett intresse för ett område du aldrig tidigare hade övervägt, eller inse att en roll du hade sett framför dig inte riktigt är vad du hade väntat dig."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "En annan värdefull del av studentengagemang är människorna du möter längs vägen. Dina medstudenter är dina framtida branschkollegor, och att engagera sig i olika projekt ger naturliga tillfällen att knyta kontakt med personer som redan är etablerade i arbetslivet. Relationerna du bygger under studietiden kan öppna dörrar till branscher, yrken och möjligheter som du annars aldrig hade övervägt."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Alla professionella kontakter behöver dock inte knytas i syfte att säkra ett framtida jobb. Ibland ligger det största värdet helt enkelt i att lära av människorna runt omkring dig."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Åren på universitetet ger dig en unik möjlighet att utforska, experimentera och utvecklas professionellt innan du kliver ut i arbetslivet. Ta vara på den möjligheten, inte bara för att bli en mer attraktiv kandidat för framtida arbetsgivare, utan för att bli mer medveten om vad du själv vill ha ut av ditt yrkesliv."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Din examen kan ge dig tillträde till spelplanen, men det du gör utanför klassrummet kan vara med och avgöra vilken sorts spelare du blir."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Emma Lenstrup\n",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "content": "Projektledare för Systemvetardagen 2027",
+            "italic": true
+          }
+        ]
+      ]
+    },
     "traineeprogram": {
       "title": "Traineeprogram - ett första steg in i arbetslivet",
       "date": "4 December, 2026",

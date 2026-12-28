@@ -3,6 +3,103 @@
   "subtitle": "Stay updated with the latest news, announcements, and insights from Systemvetardagen 2026",
   "readMore": "Read more",
   "posts": {
+    "studentengagement": {
+      "title": "The value of student engagement beyond the classroom",
+      "date": "December 28, 2026",
+      "paragraphs": [
+        [
+          {
+            "type": "text",
+            "content": "A university degree provides the foundation for a professional career, but some of the most valuable career-building experiences take place outside the classroom.",
+            "italic": true
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "During the third and last year of my bachelor’s programme, a friend told me that a bachelor’s degree is like toilet paper: totally unsexy, but highly necessary. Naturally, there are varying degrees of truth to this statement, but I related to the sentiment. A bachelor's degree in Computer and Systems Sciences grants you access to the playing field and establishes you, at the very least, as an entry-level player."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "There are, of course, ways to strengthen your starting position. One common and well-established route is to pursue a master’s degree to gain more advanced and specialised skills. However, there is also much you can do throughout your years as a student."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "While university provides us with opportunities to develop technical skills such as programming, SQL and requirements engineering, other competencies are more difficult to acquire through formal education alone. Leadership, communication and teamwork are skills that develop through interaction with others, taking responsibility and navigating real-life situations."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "There is a significant difference between claiming to possess a skill and being able to demonstrate it. Anyone can call themselves a team player on their CV, but not everyone is able to explain how they’ve navigated disagreements, coordinated a team or taken responsibility for a project’s outcome."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Use your time studying to build your portfolio of experiences. Get involved in something beyond your studies, whether that means joining Systemvetardagen, becoming a teaching assistant or volunteering as a tutor. These experiences offer valuable opportunities to take on responsibilities, challenge yourself and apply your knowledge in new contexts while still pursuing your education."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Use the time to develop yourself, experiment, make decisions and discover new things about yourself. Through overseeing several projects, I've discovered both how much I enjoy project management and how much there is still to learn about effective leadership. I'd much rather make that discovery now than in a professional role where the responsibilities and consequences could be considerably greater."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Towards the end of your bachelor’s degree, you are expected to make a rather significant decision. Whether you are deciding which master’s programme to apply for or which job opportunities to pursue, you still must determine where to go next. Most programmes within Computer and Systems Sciences are broad and may lead to a variety of career paths. How will you know if you should become a developer, project manager, business analyst or IT consultant when you have limited insight into the actual professions?"
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Therefore, student engagement is not only about developing skills, but also about discovering which skills you want to develop. By exploring different roles, responsibilities and working environments before committing to a particular career path, you might discover an interest in an area you had never previously considered, or realise that a role you had envisioned yourself pursuing is not quite what you expected."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Another valuable aspect of student engagement is the people you’ll meet along the way. Your fellow students are your future professional peers, and getting involved in different projects provides a natural opportunity to connect with people who are already established in the working world. The relationships you build through your studies may introduce and gain you access to industries, professions and opportunities you would otherwise never have considered."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "However, not every professional connection needs to be established with the intention of securing a future job. Sometimes, the greatest value lies simply in learning from the people around you."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Your years at university offer a unique opportunity to explore, experiment and develop professionally before entering the working world. Make use of that opportunity, not solely to become a more attractive candidate to future employers, but to become more aware of what you want from your own professional life."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Your degree may grant you access to the playing field, but what you do beyond the classroom can help determine what kind of player you become."
+          }
+        ],
+        [
+          {
+            "type": "text",
+            "content": "Emma Lenstrup\n",
+            "bold": true
+          },
+          {
+            "type": "text",
+            "content": "Project Manager, Systemvetardagen 2027",
+            "italic": true
+          }
+        ]
+      ]
+    },
     "traineeprogram": {
       "title": "Trainee programs – a first step into working life",
       "date": "December 4, 2026",
